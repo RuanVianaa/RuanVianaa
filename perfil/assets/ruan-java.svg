@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="454" viewBox="0 0 840 454">
+<style>text{font-family:Consolas,"Cascadia Code","Fira Code",Menlo,"Courier New",monospace;font-size:14px;white-space:pre}.n{fill:#4B5563;font-size:12px}.c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#1E1B4B"/><stop offset="1" stop-color="#7C3AED"/></linearGradient></defs>
+<rect width="840" height="454" rx="12" fill="#0F0D1F"/>
+<rect width="840" height="40" rx="12" fill="url(#g)"/><rect y="28" width="840" height="12" fill="url(#g)"/>
+<circle cx="22" cy="20" r="6" fill="#FF5F57"/><circle cx="42" cy="20" r="6" fill="#FEBC2E"/><circle cx="62" cy="20" r="6" fill="#28C840"/>
+<text x="420.0" y="25" text-anchor="middle" fill="#E5E7EB" style="font-size:13px">Ruan.java</text>
+<text class="n" x="42" y="78" text-anchor="end">1</text>
+<clipPath id="c0"><rect x="56" y="62" height="22" width="0"><animate attributeName="width" from="0" to="164" begin="0.60s" dur="0.27s" fill="freeze"/></rect></clipPath>
+<text x="56" y="78" clip-path="url(#c0)" xml:space="preserve"><tspan fill="#C4B5FD">public class </tspan><tspan fill="#7DD3FC">Ruan</tspan><tspan fill="#E5E7EB"> {</tspan></text>
+<text class="n" x="42" y="100" text-anchor="end">2</text>
+<text class="n" x="42" y="122" text-anchor="end">3</text>
+<clipPath id="c2"><rect x="56" y="106" height="22" width="0"><animate attributeName="width" from="0" to="441" begin="1.05s" dur="0.73s" fill="freeze"/></rect></clipPath>
+<text x="56" y="122" clip-path="url(#c2)" xml:space="preserve"><tspan fill="#7DD3FC">    String </tspan><tspan fill="#E5E7EB">nome     </tspan><tspan fill="#E5E7EB">= </tspan><tspan fill="#A5E3A0">"Ruan Pablo Viana dos Santos"</tspan><tspan fill="#E5E7EB">;</tspan></text>
+<text class="n" x="42" y="144" text-anchor="end">4</text>
+<clipPath id="c3"><rect x="56" y="128" height="22" width="0"><animate attributeName="width" from="0" to="323" begin="1.87s" dur="0.53s" fill="freeze"/></rect></clipPath>
+<text x="56" y="144" clip-path="url(#c3)" xml:space="preserve"><tspan fill="#7DD3FC">    String </tspan><tspan fill="#E5E7EB">local    </tspan><tspan fill="#E5E7EB">= </tspan><tspan fill="#A5E3A0">"Paraguaçu, MG"</tspan><tspan fill="#E5E7EB">;</tspan></text>
+<text class="n" x="42" y="166" text-anchor="end">5</text>
+<clipPath id="c4"><rect x="56" y="150" height="22" width="0"><animate attributeName="width" from="0" to="525" begin="2.51s" dur="0.87s" fill="freeze"/></rect></clipPath>
+<text x="56" y="166" clip-path="url(#c4)" xml:space="preserve"><tspan fill="#7DD3FC">    String </tspan><tspan fill="#E5E7EB">curso    </tspan><tspan fill="#E5E7EB">= </tspan><tspan fill="#A5E3A0">"Sistemas de Informação @ IFSULDEMINAS"</tspan><tspan fill="#E5E7EB">;</tspan></text>
+<text class="n" x="42" y="188" text-anchor="end">6</text>
+<text class="n" x="42" y="210" text-anchor="end">7</text>
+<clipPath id="c6"><rect x="56" y="194" height="22" width="0"><animate attributeName="width" from="0" to="584" begin="3.55s" dur="0.97s" fill="freeze"/></rect></clipPath>
+<text x="56" y="210" clip-path="url(#c6)" xml:space="preserve"><tspan fill="#6B7280">    // de dia: supervisor administrativo-financeiro, dentro de um ERP</tspan></text>
+<text class="n" x="42" y="232" text-anchor="end">8</text>
+<clipPath id="c7"><rect x="56" y="216" height="22" width="0"><animate attributeName="width" from="0" to="558" begin="4.62s" dur="0.92s" fill="freeze"/></rect></clipPath>
+<text x="56" y="232" clip-path="url(#c7)" xml:space="preserve"><tspan fill="#7DD3FC">    String[] </tspan><tspan fill="#E5E7EB">diaADia </tspan><tspan fill="#E5E7EB">= { </tspan><tspan fill="#A5E3A0">"TOTVS RM"</tspan><tspan fill="#E5E7EB">, </tspan><tspan fill="#A5E3A0">"conciliação"</tspan><tspan fill="#E5E7EB">, </tspan><tspan fill="#A5E3A0">"contratos"</tspan><tspan fill="#E5E7EB"> };</tspan></text>
+<text class="n" x="42" y="254" text-anchor="end">9</text>
+<text class="n" x="42" y="276" text-anchor="end">10</text>
+<clipPath id="c9"><rect x="56" y="260" height="22" width="0"><animate attributeName="width" from="0" to="197" begin="5.72s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<text x="56" y="276" clip-path="url(#c9)" xml:space="preserve"><tspan fill="#6B7280">    // de noite: código</tspan></text>
+<text class="n" x="42" y="298" text-anchor="end">11</text>
+<clipPath id="c10"><rect x="56" y="282" height="22" width="0"><animate attributeName="width" from="0" to="634" begin="6.15s" dur="1.05s" fill="freeze"/></rect></clipPath>
+<text x="56" y="298" clip-path="url(#c10)" xml:space="preserve"><tspan fill="#7DD3FC">    String[] </tspan><tspan fill="#E5E7EB">foco    </tspan><tspan fill="#E5E7EB">= { </tspan><tspan fill="#A5E3A0">"Full-stack"</tspan><tspan fill="#E5E7EB">, </tspan><tspan fill="#A5E3A0">"Front-end"</tspan><tspan fill="#E5E7EB">, </tspan><tspan fill="#A5E3A0">"UI/UX"</tspan><tspan fill="#E5E7EB">, </tspan><tspan fill="#A5E3A0">"Automação"</tspan><tspan fill="#E5E7EB"> };</tspan></text>
+<text class="n" x="42" y="320" text-anchor="end">12</text>
+<text class="n" x="42" y="342" text-anchor="end">13</text>
+<clipPath id="c12"><rect x="56" y="326" height="22" width="0"><animate attributeName="width" from="0" to="197" begin="7.38s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<text x="56" y="342" clip-path="url(#c12)" xml:space="preserve"><tspan fill="#7DD3FC">    String </tspan><tspan fill="#F9A8D4">objetivo</tspan><tspan fill="#E5E7EB">() {</tspan></text>
+<text class="n" x="42" y="364" text-anchor="end">14</text>
+<clipPath id="c13"><rect x="56" y="348" height="22" width="0"><animate attributeName="width" from="0" to="642" begin="7.80s" dur="1.06s" fill="freeze"/></rect></clipPath>
+<text x="56" y="364" clip-path="url(#c13)" xml:space="preserve"><tspan fill="#C4B5FD">        return </tspan><tspan fill="#A5E3A0">"unir ERP, dados e código para acabar com o trabalho manual"</tspan><tspan fill="#E5E7EB">;</tspan></text>
+<text class="n" x="42" y="386" text-anchor="end">15</text>
+<clipPath id="c14"><rect x="56" y="370" height="22" width="0"><animate attributeName="width" from="0" to="46" begin="8.96s" dur="0.20s" fill="freeze"/></rect></clipPath>
+<text x="56" y="386" clip-path="url(#c14)" xml:space="preserve"><tspan fill="#E5E7EB">    }</tspan></text>
+<text class="n" x="42" y="408" text-anchor="end">16</text>
+<clipPath id="c15"><rect x="56" y="392" height="22" width="0"><animate attributeName="width" from="0" to="12" begin="9.26s" dur="0.20s" fill="freeze"/></rect></clipPath>
+<text x="56" y="408" clip-path="url(#c15)" xml:space="preserve"><tspan fill="#E5E7EB">}</tspan></text>
+<rect class="c" x="70" y="394" width="8" height="17" fill="#A78BFA" opacity="0"><set attributeName="opacity" to="1" begin="9.56s" fill="freeze"/></rect>
+</svg>
