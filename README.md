@@ -1,4 +1,4 @@
-<!-- ✶ Cor de destaque usada no perfil: 7C3AED (troque em todos os links para mudar o tema) -->
+
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,100:7C3AED&height=190&section=header&text=Ruan%20Pablo&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=dev%20de%20dia%20no%20ERP%20%7C%20dev%20de%20noite%20no%20c%C3%B3digo&descSize=16&descAlignY=58&animation=fadeIn"/>
 
@@ -8,8 +8,8 @@
 
 <p align="center">
   <a href="https://ruanvianaa.github.io/meu-cv/"><img src="https://img.shields.io/badge/Curr%C3%ADculo-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="Currículo"/></a>
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:SEU-EMAIL@exemplo.com"><img src="https://img.shields.io/badge/E--mail-7C3AED?style=for-the-badge&logo=maildotru&logoColor=white" alt="E-mail"/></a>
+  <a href="[https://www.linkedin.com/in/SEU-LINKEDIN/](https://www.linkedin.com/in/ruan-viana-42a2302a1/)"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:ruanpabloviana12@gmail.com"><img src="https://img.shields.io/badge/E--mail-7C3AED?style=for-the-badge&logo=maildotru&logoColor=white" alt="E-mail"/></a>
 </p>
 
 ---
@@ -45,7 +45,6 @@ Passo o dia vendo de perto onde os sistemas de uma empresa travam: planilha que 
 - 🛠️ Construindo um **simulador de escalonamento de processos** (Sistemas Operacionais)
 - 🌱 Aprendendo **Spring Security** e aprofundando em **Spring Data JPA**
 - 🐧 Fazendo o **RH104 (Linux Fundamentals)** pela Red Hat Academy
-- 🎯 Buscando **estágio ou vaga júnior** em desenvolvimento
 
 ---
 
