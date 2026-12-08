@@ -1,15 +1,15 @@
 <!-- ✶ Cor de destaque usada no perfil: 7C3AED (troque em todos os links para mudar o tema) -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,100:7C3AED&height=190&section=header&text=Ruan%20Pablo&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=dev%20de%20dia%20no%20ERP%20%E2%9C%B6%20dev%20de%20noite%20no%20c%C3%B3digo&descSize=16&descAlignY=58&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,100:7C3AED&height=190&section=header&text=Ruan%20Pablo&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=dev%20de%20dia%20no%20ERP%20%7C%20dev%20de%20noite%20no%20c%C3%B3digo&descSize=16&descAlignY=58&animation=fadeIn"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=900&color=7C3AED&center=true&vCenter=true&width=620&lines=Desenvolvimento+Web+%E2%9C%B6+Front-end+%E2%9C%B6+UI%2FUX;Java+%E2%9C%B6+Spring+%E2%9C%B6+Python+%E2%9C%B6+Flask;Sistemas+ERP+%2B+Tecnologia+%3D+%E2%9C%B6" alt="Desenvolvimento Web ✶ Front-end ✶ UI/UX"/>
 </p>
 
 <p align="center">
-  <a href="https://ruanvianaa.github.io/meu-cv/"><img src="https://img.shields.io/badge/✶_Currículo-1E1B4B?style=for-the-badge&logoColor=white" alt="Currículo"/></a>
+  <a href="https://ruanvianaa.github.io/meu-cv/"><img src="https://img.shields.io/badge/Curr%C3%ADculo-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="Currículo"/></a>
   <a href="https://www.linkedin.com/in/SEU-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:SEU-EMAIL@exemplo.com"><img src="https://img.shields.io/badge/E--mail-1E1B4B?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
+  <a href="mailto:SEU-EMAIL@exemplo.com"><img src="https://img.shields.io/badge/E--mail-7C3AED?style=for-the-badge&logo=maildotru&logoColor=white" alt="E-mail"/></a>
 </p>
 
 ---
@@ -20,7 +20,7 @@
 public class Ruan {
 
     String nome      = "Ruan Pablo Viana dos Santos";
-    String local     = "Paraguaçu, MG 🇧🇷";
+    String local     = "Paraguaçu, MG";
     String curso     = "Sistemas de Informação @ IFSULDEMINAS (2025 → 2028)";
 
     // de dia: supervisor administrativo-financeiro, vivendo dentro de um ERP
@@ -104,8 +104,7 @@ Passo o dia vendo de perto onde os sistemas de uma empresa travam: planilha que 
 ### ✶ no GitHub
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=RuanVianaa&show_icons=true&hide_border=true&locale=pt-br&bg_color=1E1B4B&title_color=C4B5FD&icon_color=7C3AED&text_color=E5E7EB"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RuanVianaa&layout=compact&hide_border=true&locale=pt-br&bg_color=1E1B4B&title_color=C4B5FD&text_color=E5E7EB"/>
+  <img src="https://streak-stats.demolab.com?user=RuanVianaa&locale=pt_BR&hide_border=true&background=1E1B4B&ring=7C3AED&fire=C4B5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=A1A1AA&stroke=7C3AED" alt="Sequência de contribuições"/>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:1E1B4B&height=110&section=footer"/>
